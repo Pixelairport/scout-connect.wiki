@@ -1,7 +1,7 @@
 Die Installation ist relativ einfach. Du solltest composer bereits installiert haben. Die meisten Frameworks nutzen ebenfalls composer. Solltest du noch nicht composer nutzen, installiere bitte zuerst [Composer](https://getcomposer.org/).
 
 Anschließend gibst du in deinem Commandozeilentool (z.B. Terminal) folgenden befehl im Root Verzeichnis deines Projektes ein:
-`https://getcomposer.org/`.
+`composer require pixelairport/scout-connect`.
 
 
 Jetzt kannst du das Paket laden und nutzen. Solltest du kein Framework nutzen, vergiss nicht die ``autoload.php`` aus dem Vendor Verzeichnis in deinem Script zu laden:
