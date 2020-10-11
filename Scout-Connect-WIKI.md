@@ -2,7 +2,7 @@
 
 [de]
 
-Hier findest du alle Infos, wie du Scout Connect in deinem Projekt verwendest. Weiter zur deutschen Version.
+Hier findest du alle Infos, wie du Scout Connect in deinem Projekt verwendest. [Weiter zur deutschen Version](https://github.com/Pixelairport/scout-connect/wiki/%5Bde%5D-Installation).
 
 [en]
 
