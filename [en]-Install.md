@@ -2,7 +2,7 @@ The installation is very simple. You should use composer for it. All modern fram
 
 After that, you can install the package via command line tool like Terminal on Mac. Just navigate to the root folder of your project and do:
 
-`https://getcomposer.org/`.
+`composer require pixelairport/scout-connect`.
 
 Now you can use the package. If you are not using a framework, which loads composer packages, you should load the ``autoload.php`` from the vendor directory. 
 
