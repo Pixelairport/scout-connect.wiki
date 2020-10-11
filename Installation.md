@@ -4,13 +4,13 @@ Anschließend gibst du in deinem Commandozeilentool (z.B. Terminal) folgenden be
 `https://getcomposer.org/`.
 
 
-Jetzt kannst du das Paket laden und nutzen. Solltest du kein Framework nutzen, vergiss nicht die ``autoload.php`` in deinem Script zu laden:
+Jetzt kannst du das Paket laden und nutzen. Solltest du kein Framework nutzen, vergiss nicht die ``autoload.php`` aus dem Vendor Verzeichnis in deinem Script zu laden:
 
 `require_once '../vendor/autoload.php';`
 
 Jetzt kannst du deine Objekte von IS24 laden:
 
-`
+```php
 use Pixelairport\ScoutConnect\ImmoScout\User;
 
 /**
@@ -29,7 +29,15 @@ $offers = $is24->findOffers();
 
 // Objekte anzeigen
 print_r($offers['data']);
-`
+```
 
 # WICHTIG
-Eines der größten Probleme ist, dass die Nutzer die falschen Zugangsdaten nutzen. Bitte geht zuerst zu https://rest.immobilienscout24.de/restapi/security/registration und legt euch einen Key und Secret an. 
+Eines der größten Probleme die oft auftreten ist, dass die Nutzer die falschen Zugangsdaten nutzen. Bitte gehe zuerst zu [https://rest.immobilienscout24.de/restapi/security/registration](https://rest.immobilienscout24.de/restapi/security/registration) und leg einen Key und Secret an. Nun fehlen für das Codebeispiel noch $access_token und $token_secret. Die erhälst du im Playground von IS24. 
+
+- Gehe auf [https://playground.immobilienscout24.de/rest/playground](https://playground.immobilienscout24.de/rest/playground) 
+- Wähle links oben "Use a own consumer key and secret" und gibt dein Key und Secret ein. Bestätige deine Auswahl.
+- Darunter findest du die Box "Request Helper Frame". Klicke dort auf den Button um dein Request Token zu erstellen.
+- Gehe weiter runter zur nächsten Box: "oAuth-Frame". 
+- Klicke "Request Token".
+- Klicke "Authorize"
+- Jetzt sollte im Feld "Access Token" und "Token Secret" deine Daten für den Access stehen. Diese nutzt du für $access_token und $token_secret.
