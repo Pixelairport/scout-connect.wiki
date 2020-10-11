@@ -10,7 +10,8 @@ Jetzt kannst du das Paket laden und nutzen. Solltest du kein Framework nutzen, v
 
 Jetzt kannst du deine Objekte von IS24 laden:
 
-`use Pixelairport\ScoutConnect\ImmoScout\User;
+`
+use Pixelairport\ScoutConnect\ImmoScout\User;
 
 /**
  * Die Keys erhälst du bei IS24
@@ -27,7 +28,8 @@ $is24 = new User($key, $secret, $access_token, $token_secret);
 $offers = $is24->findOffers();
 
 // Objekte anzeigen
-print_r($offers['data']);`
+print_r($offers['data']);
+`
 
 # WICHTIG
 Eines der größten Probleme ist, dass die Nutzer die falschen Zugangsdaten nutzen. Bitte geht zuerst zu https://rest.immobilienscout24.de/restapi/security/registration und legt euch einen Key und Secret an. 
