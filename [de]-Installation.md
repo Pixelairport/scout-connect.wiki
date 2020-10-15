@@ -31,6 +31,20 @@ $offers = $is24->findOffers();
 print_r($offers['data']);
 ```
 
+Du erhälst mit dem Code die ersten zwanzig Objekte, da die Standardwert für pageSize 20 sind. Mit dem parameter pageNumber kannst du auf die nächste seite Blättern. Hier ein paar Beispiele:
+
+```php
+// Zeige die Objekte 21-40
+$offers = $is24->findOffers(['pagenumber'=>2]);
+
+// Zeige die ersten 5 Objekte
+$offers = $is24->findOffers(['pagesize'=>5]);
+
+// Zeige die Objekte 11-15
+$offers = $is24->findOffers(['pagesize'=>5, 'pagenumber'=>3]);
+
+```
+
 # WICHTIG
 Eines der größten Probleme die oft auftreten ist, dass die Nutzer die falschen Zugangsdaten nutzen. Bitte gehe zuerst zu [https://rest.immobilienscout24.de/restapi/security/registration](https://rest.immobilienscout24.de/restapi/security/registration) und leg einen Key und Secret an. Nun fehlen für das Codebeispiel noch $access_token und $token_secret. Die erhälst du im Playground von IS24. 
 
