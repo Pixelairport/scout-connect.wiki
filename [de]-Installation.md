@@ -31,7 +31,7 @@ $offers = $is24->findOffers();
 print_r($offers['data']);
 ```
 
-Du erhälst mit dem Code die ersten zwanzig Objekte, da die Standardwert für pageSize 20 sind. Mit dem parameter pageNumber kannst du auf die nächste seite Blättern. Hier ein paar Beispiele:
+Du erhälst mit dem Code die ersten zwanzig Objekte, da die Standardwert für pagesize 20 sind. Mit dem parameter pagenumber kannst du auf die nächste seite Blättern. Hier ein paar Beispiele:
 
 ```php
 // Zeige die Objekte 21-40
