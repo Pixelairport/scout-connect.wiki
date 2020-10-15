@@ -31,6 +31,20 @@ $offers = $is24->findOffers();
 print_r($offers['data']);
 ```
 
+The code above returns 20 objects, because 20 is the default value for pagesize. Here are some code examples to get all your objects.
+
+```php
+// Show objects 21-40
+$offers = $is24->findOffers(['pagenumber'=>2]);
+
+// Show the first 5 Objekte
+$offers = $is24->findOffers(['pagesize'=>5]);
+
+// Show the objects 11-15
+$offers = $is24->findOffers(['pagesize'=>5, 'pagenumber'=>3]);
+
+```
+
 # IMPORTANT
 One of the biggest problems is, that people use wrong auth data. Please first go to [https://rest.immobilienscout24.de/restapi/security/registration](https://rest.immobilienscout24.de/restapi/security/registration) and create a key and secret. After that the access_token and token_secret is still missing. You will get these from the IS24 Playground:
 
